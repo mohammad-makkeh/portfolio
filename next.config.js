@@ -13,7 +13,7 @@ const nextConfig = {
       },
       // Proxy all /v2 requests (including nested paths) to external deployment, keeping /v2 in the URL
       {
-        source: '/gsap-demos/kubo/:path*',
+        source: '/kobo/:path*',
         destination: 'https://kubo-demo.vercel.app/:path*',
       },
     ]
