@@ -11,10 +11,15 @@ const nextConfig = {
         source: '/v2/:path*',
         destination: 'https://moe-mak-potfolio.vercel.app/:path*',
       },
-      // Proxy all /v2 requests (including nested paths) to external deployment, keeping /v2 in the URL
+      // Proxy all /kobo requests (including nested paths) to external deployment, keeping /kobo in the URL
       {
         source: '/kobo/:path*',
         destination: 'https://kubo-demo.vercel.app/:path*',
+      },
+      // Proxy all /iris requests (including nested paths) to external deployment, keeping /iris in the URL
+      {
+        source: '/kobo/:path*',
+        destination: 'https://iris-alpha-ivory.vercel.app/:path*',
       },
     ]
   },
