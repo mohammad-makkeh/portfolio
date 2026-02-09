@@ -18,7 +18,7 @@ const nextConfig = {
       },
       // Proxy all /iris requests (including nested paths) to external deployment, keeping /iris in the URL
       {
-        source: '/kobo/:path*',
+        source: '/iris/:path*',
         destination: 'https://iris-alpha-ivory.vercel.app/:path*',
       },
     ]
